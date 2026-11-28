@@ -1,0 +1,6 @@
+@HairSalonReservation_HostAddress = http://localhost:5179
+
+GET {{HairSalonReservation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
